@@ -1,0 +1,1 @@
+hello Github,this is my first try to write something at this new place.Awww my English is soooooo poor.Anyway,I'm going to find more things.
